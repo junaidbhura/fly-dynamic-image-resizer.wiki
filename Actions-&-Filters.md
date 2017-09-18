@@ -1,3 +1,25 @@
+## Actions
+
+### fly_image_created
+
+Triggered when a fly image is created for an image. This plugin uses this action to [optimize](https://github.com/junaidbhura/fly-dynamic-image-resizer/wiki/Optimization) the image.
+
+Usage:
+```php
+/**
+* New Fly Image created.
+*
+* @param int    $attachment_id
+* @param string $fly_file_path
+*/
+function my_fly_image_created( $attachment_id, $fly_file_path ) {
+	// Do something
+}
+add_action( 'fly_image_created', 'my_fly_image_created', 20, 2 );
+```
+
+## Filters
+
 ### fly_dir_path
 
 Allows changing the folder in which all the cached images are stored.
