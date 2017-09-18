@@ -20,7 +20,7 @@ array(
 )
 ```
 
-&nbsp;
+***
 
 #### `fly_get_attachment_image( $attachment_id, $size, $crop, $attr )`
 
@@ -39,7 +39,7 @@ Returns a HTML IMG element string:
 <img src="http://yoursite.com/wp-content/uploads/fly-images/10/your-image-500x500-c.jpg" width="500" height="500" alt="Alt text" />
 ```
 
-&nbsp;
+***
 
 ### Example 1: Pre-defined Image Sizes
 
@@ -71,7 +71,7 @@ Let's get the image from our example above which has a crop position defined:
 <?php echo fly_get_attachment_image( get_post_thumbnail_id(), 'cropped_top_left' ); ?>
 ```
 
-&nbsp;
+***
 
 ### Example 2: Dynamic Image Sizes
 
@@ -93,7 +93,7 @@ Lets get the post thumbnail cropped from the bottom right:
 <?php echo fly_get_attachment_image( get_post_thumbnail_id(), array( 500, 500 ), array( 'right', 'bottom' ) ); ?>
 ```
 
-&nbsp;
+***
 
 ### A note on Crop Positions
 
