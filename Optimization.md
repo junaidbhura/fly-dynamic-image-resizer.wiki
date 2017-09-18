@@ -49,3 +49,11 @@ function my_fly_images_optimize_commands( $commands ) {
 }
 add_filter( 'fly_images_optimize_commands', 'my_fly_images_optimize_commands' );
 ```
+
+***
+
+### Automatic optimization or WP CLI
+
+Depending on your server, you can take a call on whether or not to automatically optimize new Fly images using [this filter](https://github.com/junaidbhura/fly-dynamic-image-resizer/wiki/Actions-&-Filters#fly_optimize_new_images).
+
+Alternatively, you can use [this WP CLI command](https://github.com/junaidbhura/fly-dynamic-image-resizer/wiki/WP-CLI#optimize---all) in a cron job to automatically optimize images periodically.
