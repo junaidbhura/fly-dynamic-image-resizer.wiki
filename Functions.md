@@ -1,4 +1,10 @@
-## Functions
+[1. Functions](https://github.com/junaidbhura/fly-dynamic-image-resizer/wiki/Functions/_edit#1-functions)
+
+[2. Examples](https://github.com/junaidbhura/fly-dynamic-image-resizer/wiki/Functions/_edit#2-examples)
+
+[3. A Note on Crop Positions](https://github.com/junaidbhura/fly-dynamic-image-resizer/wiki/Functions/_edit#3-a-note-on-crop-positions)
+
+## 1. Functions
 
 #### `fly_get_attachment_image_src( $attachment_id, $size, $crop )`
 
@@ -40,6 +46,7 @@ Returns a HTML IMG element string:
 ```
 
 ***
+## 2. Examples
 
 ### Example 1: Pre-defined Image Sizes
 
@@ -95,7 +102,7 @@ Lets get the post thumbnail cropped from the bottom right:
 
 ***
 
-### A note on Crop Positions
+## 3. A Note on Crop Positions
 
 Crop positions are set using an array. The first parameter of the array needs to be the x-axis crop and the second parameter needs to be the y-axis crop. This feature **will not** work the other way around.
 
