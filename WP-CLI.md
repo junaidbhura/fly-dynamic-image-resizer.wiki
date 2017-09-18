@@ -29,7 +29,7 @@ Optimizes new fly images since the last time this command was run. This stores a
 
 Optionally, you can ignore the `fly_images_optimized_at` and just optimize all images.
 
-Usage 1: `wp fly-images optimize`
+Usage 1: `wp fly-images optimize` <-- This optimizes all **new** Fly images since the last run
 
-Usage 2: `wp fly-images optimize --all`
+Usage 2: `wp fly-images optimize --all` <-- This optimizes all Fly images
 
