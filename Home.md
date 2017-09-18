@@ -1,7 +1,3 @@
-# Fly Dynamic Image Resizer
-
-**[Download the WP Plugin! ♥](https://wordpress.org/plugins/fly-dynamic-image-resizer/)**
-
 ## The magical functions 🎩
 
 #### `fly_get_attachment_image_src( $attachment_id, $size, $crop )`
