@@ -1,5 +1,3 @@
-## Filters
-
 ### fly_dir_path
 
 Allows changing the folder in which all the cached images are stored.
