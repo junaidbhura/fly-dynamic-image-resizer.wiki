@@ -2,7 +2,7 @@
 
 ### fly_image_created
 
-Triggered when a fly image is created for an image. This plugin uses this action to [optimize](https://github.com/junaidbhura/fly-dynamic-image-resizer/wiki/Optimization) the image.
+Triggered when a fly image is created for an image. You can use this hook to optimize your images.
 
 Usage:
 ```php
@@ -79,30 +79,4 @@ function my_fly_get_attachment_image_attributes( $attr, $attachment, $size ) {
 	return return $attr;
 }
 add_filter( 'fly_get_attachment_image_attributes', 'my_fly_get_attachment_image_attributes', 10, 3 );
-```
-
-***
-
-### fly_optimize_new_images
-
-Whether or not new fly images are _automatically_ optimized when they are created. This **does not** affect images that are already created. This is `false` by default. You might not want to enable this if your server is slow.
-
-More information: [https://github.com/junaidbhura/fly-dynamic-image-resizer/wiki/Optimization](https://github.com/junaidbhura/fly-dynamic-image-resizer/wiki/Optimization)
-
-Usage:
-```php
-add_filter( 'fly_optimize_new_images', '__return_true' );
-```
-
-***
-
-### fly_optimize_new_images_logged_in
-
-Whether or not new fly images are _automatically_ optimized when they are created only when a **logged in user** views it for the first time. This **does not** affect images that are already created. This is `false` by default. You might not want to enable this if your server is slow.
-
-More information: [https://github.com/junaidbhura/fly-dynamic-image-resizer/wiki/Optimization](https://github.com/junaidbhura/fly-dynamic-image-resizer/wiki/Optimization)
-
-Usage:
-```php
-add_filter( 'fly_optimize_new_images_logged_in', '__return_true' );
 ```
