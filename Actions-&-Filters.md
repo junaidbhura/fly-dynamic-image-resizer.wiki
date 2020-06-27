@@ -80,3 +80,24 @@ function my_fly_get_attachment_image_attributes( $attr, $attachment, $size ) {
 }
 add_filter( 'fly_get_attachment_image_attributes', 'my_fly_get_attachment_image_attributes', 10, 3 );
 ```
+
+### fly_attached_file
+
+Use this filter to dynamically change the path of an image before it is cropped.
+
+Usage:
+```php
+/**
+ * Fly Attached File
+ *
+ * @param  string $attached_file
+ * @param  integer $attachment_id
+ * @param  mixed $size
+ * @param  boolean $crop
+ * @return void
+ */
+function different_fly_attached_file( $attached_file, $attachment_id, $size, $crop ) {
+    return '/path/to/different/file.jpg';
+}
+add_filter( 'fly_attached_file', 'different_fly_attached_file', 10, 4 );
+```
