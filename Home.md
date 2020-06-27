@@ -85,7 +85,7 @@ Lets get the post thumbnail using some dynamic image sizes:
 Here's another way you can do this:
 
 ```php
-<?php $image = fly_get_attachment_image_src( get_post_thumbnail_id(), 'home_page_square', array( 500, 500 ), true ); echo '<img src="' . $image['src'] . '" width="' . $image['width'] . '" height="' . $image['height'] . '" />'; ?>
+<?php $image = fly_get_attachment_image_src( get_post_thumbnail_id(), array( 500, 500 ), true ); echo '<img src="' . $image['src'] . '" width="' . $image['width'] . '" height="' . $image['height'] . '" />'; ?>
 ```
 
 Lets get the post thumbnail cropped from the bottom right:
