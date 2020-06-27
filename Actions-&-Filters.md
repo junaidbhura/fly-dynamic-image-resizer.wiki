@@ -90,7 +90,7 @@ Use this filter to dynamically change the path of an image before it is cropped.
 Usage:
 ```php
 /**
- * Fly Attached File
+ * Fly Attached File.
  *
  * @param  string $attached_file
  * @param  integer $attachment_id
